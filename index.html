@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="timeclock">
+<head>
+<meta charset="utf-8">
+<title>The Little Gym of West Ashley</title>
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/timeclock.css" rel="stylesheet">
+<base href="/timeclock/" />
+</head>
+<body>
+    <div class="contain">
+        <h1>TLG West Ashley</h1>
+        <div ng-view></div>
+    </div>
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="//ajax.googleapis.com/ajax/libs/angularjs/1.0.7/angular.min.js"></script>
+<script src="app/app.js"></script>
+<script src="app/controllers/clock.js"></script>
+<script src="app/controllers/admin.js"></script>
+<script src="app/controllers/edit.js"></script>
+</body>
+</html>
